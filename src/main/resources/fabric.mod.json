@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "noinvtab",
+	"version": "${version}",
+	"name": "No Inventory Tab Cycling",
+	"description": "A mod that disables cycling through inventory and gameplay screens through pressing tab, which interferes with tab keybinds",
+	"authors": [
+		"Lucas"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"lucas.noinvtab.NoInventoryTabCycling"
+		]
+	},
+	"mixins": [
+		"noinvtab.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25"
+	}
+}
